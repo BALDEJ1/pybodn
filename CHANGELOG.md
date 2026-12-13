@@ -7,6 +7,8 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+## [1.2.0] - 2026-12-13
+
 ### Added
 
 - `MemoryEngine.namespaces()` and its async twin list the namespaces that hold at least one record, archived and expired records included, each once and in code point order. A namespace whose last record is deleted or purged is no longer listed.
